@@ -1,0 +1,179 @@
+body{
+    display: flex;
+    height: 650px;
+    justify-content:center;
+    align-items: center;
+
+}
+
+.container{
+    height: 625px;
+    width: 600px;
+    /* border: 2px solid red; */
+    margin-left: 200px;
+}
+.row1{
+    height: 75px;
+    width: 600px;
+    /* border: 2px solid; */
+    display: flex;
+    
+    
+}
+.subchild-1{
+    height: 75px;
+    width:75px;
+    /* border: 2px solid; */
+    
+}
+.subchild-1:nth-child(odd){
+    background-color: brown;
+}
+.subchild-1:nth-child(even){
+    background-color: burlywood;
+}
+.row2{
+    height: 75px;
+    width: 600px;
+    /* border: 2px solid; */
+    display: flex;   
+}
+.subchild-2{
+    height: 75px;
+    width:75px;
+    /* border: 2px solid; */
+    
+}
+.subchild-2:nth-child(odd){
+    background-color: burlywood;
+}
+.subchild-2:nth-child(even){
+    background-color: brown;
+}
+.row3{
+    height: 75px;
+    width: 600px;
+    /* border: 2px solid; */
+    display: flex;
+    
+    
+}
+.subchild-3{
+    height: 75px;
+    width:75px;
+    /* border: 2px solid; */
+    
+}
+.subchild-3:nth-child(odd){
+    background-color: brown;
+}
+.subchild-3:nth-child(even){
+    background-color: burlywood;
+}
+.row4{
+    height: 75px;
+    width: 600px;
+    /* border: 2px solid; */
+    display: flex;
+    
+    
+}
+.subchild-4{
+    height: 75px;
+    width:75px;
+    /* border: 2px solid; */
+    
+}
+.subchild-4:nth-child(odd){
+    background-color: burlywood;
+}
+.subchild-4:nth-child(even){
+    background-color: brown;
+}
+.row5{
+    height: 75px;
+    width: 600px;
+    /* border: 2px solid; */
+    display: flex;
+    
+    
+}
+.subchild-5{
+    height: 75px;
+    width:75px;
+    /* border: 2px solid; */
+    
+}
+.subchild-5:nth-child(odd){
+    background-color: brown;
+}
+.subchild-5:nth-child(even){
+    background-color: burlywood;
+}
+.row6{
+    height: 75px;
+    width: 600px;
+    /* border: 2px solid; */
+    display: flex;
+    
+    
+}
+.subchild-6{
+    height: 75px;
+    width:75px;
+    /* border: 2px solid; */
+    
+}
+.subchild-6:nth-child(odd){
+    background-color:burlywood;
+}
+.subchild-6:nth-child(even){
+    background-color: brown;
+}
+.row7{
+    height: 75px;
+    width: 600px;
+    /* border: 2px solid; */
+    display: flex;
+    
+    
+}
+.subchild-7{
+    height: 75px;
+    width:75px;
+    /* border: 2px solid; */
+    
+}
+.subchild-7:nth-child(odd){
+    background-color: brown;
+}
+.subchild-7:nth-child(even){
+    background-color: burlywood;
+}
+.row8{
+    height: 75px;
+    width: 600px;
+    /* border: 2px solid; */
+    display: flex;
+    
+    
+}
+.subchild-8{
+    height: 75px;
+    width:75px;
+    /* border: 2px solid; */
+    
+}
+.subchild-8:nth-child(odd){
+    background-color:burlywood;
+}
+.subchild-8:nth-child(even){
+    background-color: brown;
+}
+
+img{
+  margin-left: 15px;
+  width: 60%;
+  height: 50%;
+  margin-top: 10px;
+}
